@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DROPZONE | Exclusive Product Tracker</title>
+    <meta name="description" content="Track limited-edition product drops and get exclusive insights with our AI chatbot.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Marked.js for Markdown parsing in chat -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <h1 class="logo">DROP<span class="highlight">ZONE</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Active Drops</a></li>
+                    <li><a href="#">Upcoming</a></li>
+                    <li><a href="#">Past</a></li>
+                </ul>
+            </nav>
+            <!-- Chat toggle button removed for split layout -->
+        </div>
+    </header>
+
+    <div class="split-layout">
+        <!-- Main Content (Left Panel) -->
+        <main class="content-panel container">
+        <section class="hero">
+            <h2>Track The Most <span class="highlight">Exclusive</span> Drops.</h2>
+            <p>Stay ahead of the game with real-time tracking of limited-edition sneakers, streetwear, and collectibles.</p>
+        </section>
+
+        <section class="drops-section">
+            <div class="section-header">
+                <h3>Trending Drops</h3>
+                <div class="filter-tabs">
+                    <button class="tab active">All</button>
+                    <button class="tab">Sneakers</button>
+                    <button class="tab">Streetwear</button>
+                    <button class="tab">Collectibles</button>
+                </div>
+            </div>
+            
+            <div class="drops-grid" id="drops-grid">
+                <!-- Drop Cards will be injected here by JS -->
+            </div>
+        </section>
+    </main>
+
+    <!-- AI Chatbot Interface (Right Panel) -->
+    <div class="chat-panel" id="chatbot-overlay">
+        <div class="chatbot-container">
+            <div class="chat-header">
+                <div class="chat-title">
+                    <i class="fa-solid fa-robot"></i>
+                    <div>
+                        <h4>Drop Expert AI</h4>
+                        <span class="status"><span class="dot"></span> Online</span>
+                    </div>
+                </div>
+                <!-- Close button removed -->
+            </div>
+            
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">
+                    <div class="avatar"><i class="fa-solid fa-robot"></i></div>
+                    <div class="content">
+                        <p>Welcome to DROPZONE! I'm your AI expert on limited-edition drops, sneakers, streetwear, and exclusive merchandise. How can I help you secure your next grail?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <form id="chat-form">
+                    <input type="text" id="chat-input" placeholder="Ask about releases, sizing, or brand history..." required autocomplete="off">
+                    <button type="submit" id="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </div>
+    </div> <!-- End split-layout -->
+
+    <!-- Scripts -->
+    <script src="env.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
